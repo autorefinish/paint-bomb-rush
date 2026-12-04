@@ -4,7 +4,6 @@ Mix red, yellow and blue paint to match each stage's target color and splat the 
 
 ▶ **Play in your browser:** https://autorefinish.github.io/paint-bomb-rush/
 ▶ Also on itch.io: https://paintcolor.itch.io/paint-bomb-rush
-▶ Also on Newgrounds: https://www.newgrounds.com/portal/view/1065940
 ▶ Gameplay video: https://youtube.com/shorts/eN05yezdnQ4
 
 - 13 weapons, 12 monsters, 4 bosses, daily challenge, upgrade shop
